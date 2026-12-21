@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | RRPhotography</title>
+  <meta name="description" content="Wedding, portrait and engagement photography portfolio by RRPhotography.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">RRPhotography</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" aria-label="Main">
+        <ul class="nav__links nav__links--left">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" class="is-active">Portfolio</a></li>
+        </ul>
+        <ul class="nav__links nav__links--right">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="nav__cta">Inquire</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head container">
+      <p class="eyebrow">Portfolio</p>
+      <h1>Stories I've <span class="script">told</span></h1>
+      <p>A selection of weddings, portraits and engagement sessions. Click any photo to see it full size.</p>
+    </section>
+
+    <div class="container">
+      <div class="filters" role="group" aria-label="Filter photos">
+        <button class="is-active" data-filter="all">All</button>
+        <button data-filter="weddings">Weddings</button>
+        <button data-filter="portraits">Portraits</button>
+        <button data-filter="engagements">Engagements</button>
+      </div>
+
+      <!--
+        To add a photo: copy one <button> block below.
+        data-category = weddings | portraits | engagements
+        data-full     = large version shown in the viewer
+        img src       = smaller version shown in the grid
+      -->
+      <div class="gallery">
+        <button class="gallery__item" data-category="weddings" data-full="https://picsum.photos/id/1011/1800/2400">
+          <img src="https://picsum.photos/id/1011/600/800" width="600" height="800" alt="Couple on a lakeside boat" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="portraits" data-full="https://picsum.photos/id/1027/1800/1200">
+          <img src="https://picsum.photos/id/1027/600/400" width="600" height="400" alt="Close-up portrait in soft light" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="engagements" data-full="https://picsum.photos/id/1005/1800/2700">
+          <img src="https://picsum.photos/id/1005/600/900" width="600" height="900" alt="Engagement session by the sea" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="weddings" data-full="https://picsum.photos/id/1012/1800/1200">
+          <img src="https://picsum.photos/id/1012/600/400" width="600" height="400" alt="Walking together after the ceremony" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="portraits" data-full="https://picsum.photos/id/338/1800/2400">
+          <img src="https://picsum.photos/id/338/600/800" width="600" height="800" alt="Coastal portrait" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="engagements" data-full="https://picsum.photos/id/342/1800/2250">
+          <img src="https://picsum.photos/id/342/600/750" width="600" height="750" alt="Afternoon in the city" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="weddings" data-full="https://picsum.photos/id/1059/1800/2700">
+          <img src="https://picsum.photos/id/1059/600/900" width="600" height="900" alt="Details of the day" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="portraits" data-full="https://picsum.photos/id/64/1800/2250">
+          <img src="https://picsum.photos/id/64/600/750" width="600" height="750" alt="Studio portrait" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="engagements" data-full="https://picsum.photos/id/1062/1800/1200">
+          <img src="https://picsum.photos/id/1062/600/400" width="600" height="400" alt="Golden hour together" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="weddings" data-full="https://picsum.photos/id/129/1800/1200">
+          <img src="https://picsum.photos/id/129/600/400" width="600" height="400" alt="Reception lights" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="portraits" data-full="https://picsum.photos/id/177/1800/2400">
+          <img src="https://picsum.photos/id/177/600/800" width="600" height="800" alt="Portrait by the window" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="engagements" data-full="https://picsum.photos/id/1025/1800/1800">
+          <img src="https://picsum.photos/id/1025/600/600" width="600" height="600" alt="With the family dog" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="weddings" data-full="https://picsum.photos/id/1076/1800/2400">
+          <img src="https://picsum.photos/id/1076/600/800" width="600" height="800" alt="First look" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="portraits" data-full="https://picsum.photos/id/91/1800/1200">
+          <img src="https://picsum.photos/id/91/600/400" width="600" height="400" alt="Natural light portrait" loading="lazy">
+        </button>
+        <button class="gallery__item" data-category="engagements" data-full="https://picsum.photos/id/1036/1800/2400">
+          <img src="https://picsum.photos/id/1036/600/800" width="600" height="800" alt="Winter engagement" loading="lazy">
+        </button>
+      </div>
+    </div>
+
+  <!-- Scrolling banner -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track"><span>let's tell your story</span><span class="dot">✦</span><span>book your date</span><span class="dot">✦</span><span>now booking 2027</span><span class="dot">✦</span><span>let's tell your story</span><span class="dot">✦</span><span>book your date</span><span class="dot">✦</span><span>now booking 2027</span><span class="dot">✦</span><span>let's tell your story</span><span class="dot">✦</span><span>book your date</span><span class="dot">✦</span><span>now booking 2027</span><span class="dot">✦</span><span>let's tell your story</span><span class="dot">✦</span><span>book your date</span><span class="dot">✦</span><span>now booking 2027</span><span class="dot">✦</span></div>
+  </div>
+
+    <section class="section">
+      <div class="container cta reveal">
+        <h2>Love what you <span class="script">see?</span></h2>
+        <p>Let's talk about your wedding, engagement or portrait session.</p>
+        <a href="contact.html" class="btn">Inquire Now</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-screen viewer -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+    <button class="lightbox__close" aria-label="Close">&times;</button>
+    <button class="lightbox__prev" aria-label="Previous photo">&lsaquo;</button>
+    <img class="lightbox__img" src="" alt="">
+    <button class="lightbox__next" aria-label="Next photo">&rsaquo;</button>
+    <p class="lightbox__caption"></p>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="footer__logo">RRPhotography</a>
+      <p class="footer__tag">Portrait &amp; wedding photography for <span class="script">real love stories</span></p>
+      <ul class="footer__nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Inquire</a></li>
+      </ul>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year></span> RRPhotography. All rights reserved.</span>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>

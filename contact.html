@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | RRPhotography</title>
+  <meta name="description" content="Get in touch about wedding, engagement and portrait photography. Check availability and request a quote.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">RRPhotography</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__menu" aria-label="Main">
+        <ul class="nav__links nav__links--left">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Portfolio</a></li>
+        </ul>
+        <ul class="nav__links nav__links--right">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="nav__cta is-active">Inquire</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head container">
+      <p class="eyebrow">Contact &amp; Booking</p>
+      <h1>Let's <span class="script">talk</span></h1>
+      <p>Tell me a little about what you have in mind. I reply to every message within 48 hours.</p>
+    </section>
+
+    <section class="container contact">
+      <!-- Details -->
+      <aside class="contact__info reveal">
+        <img class="arch" src="https://picsum.photos/id/1005/600/800" alt="Engagement session by the sea">
+        <h2>Get in touch</h2>
+        <p>Prefer email or a quick call? That's great too. Reach me any way you like.</p>
+        <ul class="contact__list">
+          <li><span>Email</span><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><span>Phone</span><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+          <li><span>Based in</span>Your City &mdash; available for travel</li>
+          <li><span>Follow</span><a href="#">Instagram</a> &middot; <a href="#">Facebook</a> &middot; <a href="#">Pinterest</a></li>
+        </ul>
+      </aside>
+
+      <!-- Form: replace YOUR_FORM_ID with your Formspree form ID (see js/contact.js) -->
+      <form class="form reveal" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+        <h2 class="form__title">Tell me <span class="script">everything</span></h2>
+        <div class="field">
+          <label for="name">Your name<span class="req">*</span></label>
+          <input id="name" name="name" type="text" required autocomplete="name">
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email<span class="req">*</span></label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel">
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="session">Type of session<span class="req">*</span></label>
+          <select id="session" name="session" required>
+            <option value="">Choose one…</option>
+            <option>Wedding</option>
+            <option>Elopement</option>
+            <option>Engagement</option>
+            <option>Portrait</option>
+            <option>Family</option>
+            <option>Something else</option>
+          </select>
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="date">Date (if known)</label>
+          <input id="date" name="date" type="date">
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="location">Location / venue</label>
+          <input id="location" name="location" type="text">
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field field--full">
+          <label for="message">Tell me about it<span class="req">*</span></label>
+          <textarea id="message" name="message" required minlength="10" placeholder="Who, what, the feel you're going for…"></textarea>
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+        <div class="field field--full">
+          <label for="source">How did you hear about me?</label>
+          <input id="source" name="source" type="text">
+          <p class="field__error" aria-live="polite"></p>
+        </div>
+
+        <!-- Hidden spam trap: leave empty -->
+        <div class="form__hp" aria-hidden="true">
+          <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+        </div>
+
+        <div class="form__footer">
+          <button type="submit" class="btn">Send Message</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+  <!-- Scrolling banner -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track"><span>questions</span><span class="dot">✦</span><span>answered</span><span class="dot">✦</span><span>good to know</span><span class="dot">✦</span><span>questions</span><span class="dot">✦</span><span>answered</span><span class="dot">✦</span><span>good to know</span><span class="dot">✦</span><span>questions</span><span class="dot">✦</span><span>answered</span><span class="dot">✦</span><span>good to know</span><span class="dot">✦</span><span>questions</span><span class="dot">✦</span><span>answered</span><span class="dot">✦</span><span>good to know</span><span class="dot">✦</span></div>
+  </div>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Good to Know</p>
+          <h2>Frequently asked <span class="script">questions</span></h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>How far in advance should we book?</summary>
+            <p>Weddings usually book 9 to 18 months ahead, especially for summer weekends. Portrait sessions can often be scheduled within a few weeks.</p>
+          </details>
+          <details>
+            <summary>Do you travel for weddings?</summary>
+            <p>Absolutely. I love destination weddings and elopements. Travel within the local area is included; anything further is quoted individually.</p>
+          </details>
+          <details>
+            <summary>How many photos will we receive?</summary>
+            <p>It depends on the session, but as a guide: 400 to 800 images for a full wedding day and 40 to 80 for a portrait session, all carefully edited.</p>
+          </details>
+          <details>
+            <summary>When will our photos be ready?</summary>
+            <p>Portrait galleries arrive within 2 weeks, and wedding galleries within 6 to 8 weeks. You'll get a few sneak peeks within days.</p>
+          </details>
+          <details>
+            <summary>How do we secure our date?</summary>
+            <p>A signed agreement and a 30% retainer reserve your date. The balance is due two weeks before the session.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="footer__logo">RRPhotography</a>
+      <p class="footer__tag">Portrait &amp; wedding photography for <span class="script">real love stories</span></p>
+      <ul class="footer__nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Portfolio</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Inquire</a></li>
+      </ul>
+      <div class="footer__bottom">
+        <span>&copy; <span data-year></span> RRPhotography. All rights reserved.</span>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Pinterest">Pinterest</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
